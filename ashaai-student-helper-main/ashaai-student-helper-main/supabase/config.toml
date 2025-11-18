@@ -1,0 +1,4 @@
+project_id = "gextdvecilntwtgndhmz"
+
+[functions.chat-stream]
+verify_jwt = true
